@@ -678,8 +678,6 @@ if (addCollabForm2) {
         toggleError("#collabNameError", okName);
         toggleError("#collabRoleError", okRole);
         toggleError("#collabEmailError", okEmail);
-
-    é
     };
 
     updateSubmitButtonState();
